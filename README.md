@@ -96,3 +96,10 @@ The unit tests include LangChain's standard tool tests (`langchain-tests`). The 
 ## License
 
 MIT
+
+## Release
+
+Releases are published to PyPI from a maintainer's machine, not from GitHub Actions (Actions is turned off on theastraway repos).
+
+1. Bump the version and merge to `main`.
+2. Run `~/.claude/scripts/pypi-publish-all.sh langchain-mind` on the release Mac. It builds the sdist and wheel, runs `twine check --strict`, uploads with an account-scoped PyPI API token, and confirms the new version on PyPI. A version already on PyPI is skipped.

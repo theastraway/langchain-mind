@@ -5,7 +5,7 @@
 
 [MIND](https://m-i-n-d.ai) long-term memory tools for [LangChain](https://python.langchain.com) and [LangGraph](https://langchain-ai.github.io/langgraph/) agents.
 
-MIND is a hosted memory and knowledge graph for AI agents: people, projects, decisions and past outcomes that persist across sessions, tools and agents. This package gives a LangChain agent tools to write to it and read from it over the [MIND Developer API](https://m-i-n-d.ai/developer).
+MIND is a hosted memory and knowledge graph for AI agents: people, projects, decisions and past outcomes that persist across sessions, tools and agents. This package gives a LangChain agent tools to write to it and read from it over the [MIND Developer API](https://docs.m-i-n-d.ai).
 
 This package is maintained by Astra AI, the company that builds MIND.
 
@@ -91,7 +91,7 @@ The unit tests include LangChain's standard tool tests (`langchain-tests`). The 
 
 - MIND MCP server: [theastraway/MIND_mcp](https://github.com/theastraway/MIND_mcp)
 - MIND for the Vercel AI SDK: [theastraway/mind-ai-sdk](https://github.com/theastraway/mind-ai-sdk)
-- Developer docs: [m-i-n-d.ai/developer](https://m-i-n-d.ai/developer)
+- Developer docs: [docs.m-i-n-d.ai](https://docs.m-i-n-d.ai)
 
 ## License
 
